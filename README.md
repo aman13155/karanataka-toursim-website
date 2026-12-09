@@ -54,13 +54,13 @@ Project/
 Clone the repository:
 
 ```
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone aman13155/karanataka-toursim-website
 ```
 
 Navigate to the project directory:
 
 ```
-cd YOUR_PROJECT_FOLDER
+cd karanataka-toursim-website
 ```
 
 Install dependencies:
